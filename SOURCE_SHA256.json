@@ -1,0 +1,22 @@
+{
+  ".github/ISSUE_TEMPLATE/bug_report.md": "340ef5f167bf943cfe3caec30ba6c19372acd76e5c94d8088804343c0b742329",
+  ".github/ISSUE_TEMPLATE/feature_request.md": "f36a41d21b2479b09261b36799b50aacd56376983aafd4ce9febb40606150bb4",
+  ".gitignore": "0c56179b12f8de731bbe73bd45e3edfef4363a1336e513ae2ff6b3b711752fe9",
+  "CHANGELOG.md": "7579d5cb46880eb2a5ad7757d868c87cd391fce242cc5c719d57bda3309f91dd",
+  "CONTRIBUTING.md": "e2892debed0e6c7f76c8d7d0a0a63451f86c362d85dcfef6b7a82579c7b869b7",
+  "LICENSE": "afabefce9962bf943dc4e59e497d600ac52d14b3ffe1be128dcd23fbb814519b",
+  "README.md": "8bf64e29dabea2928d573570cf692a4ef3a1d864e42eddbef518f9d555b4d3b1",
+  "SECURITY.md": "aa2af17b1de60357f5fcd85669f36a21409848fb903f7519b5a9d84d4ce478b8",
+  "docs/demo.html": "82b3fc4925f50eb18ee457022c3b81cd2ac68d4b6204e0adb1517a5024fd6d60",
+  "docs/demo.png": "66790458cb2278509057386bc1d7a9205b87fd4af5d73bffee3cddb355c1d832",
+  "docs/roadmap.md": "67c89e3cc686b62c0421c874821dd990ae805ee44f0facf336ed60042bcf4de8",
+  "docs/scope.md": "6704b41af3b7bd6391ad976babdf30ab325e9e7de65196b76c4feb09ab37cb4e",
+  "docs/verification.md": "e5a1f86195b7a4baf3d75f2cf44c4445fbc949fca71339a2dfda8a6ba776ebc7",
+  "docs/workflow.md": "42629ccc8e683be9a8d4b20eb31d9d069456bc82174a79ac805f3f945dc3e7b1",
+  "nexus_community/__init__.py": "5d97f6ad5daecd626081138f1de615c554d7179a992e484428ad5df943eb08b0",
+  "nexus_community/__main__.py": "aaa94298d1f76e1ae53155bd8419881174590f9663c1b44a24907a85a4161af1",
+  "nexus_community/board.py": "d798d18a998fa70041a56857ca700e0c39d4bbcffcb7728978920ed8a35262e9",
+  "nexus_community/demo_report.py": "0eb1f3ca02c29dfb3c9b78bf856a84f52671d04d5562bebd23b9d18db4715cd7",
+  "nexus_community/receipts.py": "66be37a29f645c4901f10150a2aa51d5e3ace47f8c1ec6d911878c0c5487ed15",
+  "tests/test_community.py": "2a8d1036bdfe9f910c9706aca75f9b2b381ca72484f81d8f6c4837b743c4ee72"
+}
